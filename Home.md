@@ -58,7 +58,7 @@ Common topics:
 Found a bug?
 
 👉 Report it here:  
-https://github.com/YOUR_REPO_NAME/issues
+https://github.com/EngageCosplay/Engage-Pro-Elite-Firmware/issues
 
 Before reporting, please read:
 👉 [[How to Report an Issue]]
@@ -78,6 +78,6 @@ For hardware faults or order issues, contact via Etsy, website, or Facebook.
 
 ## 🌐 Official Website
 
-https://yourwebsitehere.com
+https://engagecosplay.com
 
 ---
