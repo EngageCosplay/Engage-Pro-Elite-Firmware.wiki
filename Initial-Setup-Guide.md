@@ -13,7 +13,7 @@ This guide will walk you through setting up your **Engage Pro Elite** for first 
 
 ---
 
-## 🔊 Step 1 – Choose Audio Mode
+## 🔊 Choose Audio Mode
 
 Engage Pro Elite supports two audio modes:
 
