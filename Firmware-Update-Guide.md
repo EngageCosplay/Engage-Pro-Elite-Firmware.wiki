@@ -59,8 +59,13 @@ Once connected, open a browser and go to: http://192.168.4.1
 ## ⬆️ Step 5 – Upload Firmware
 
 1. Navigate to **Firmware Update**
+
+<img width="888" height="823" alt="Screenshot 2026-04-20 121430" src="https://github.com/user-attachments/assets/9617d853-2eb1-4547-9683-97230cc0f917" />
+
 2. Select the `.bin` file
 3. Start the upload
+
+<img width="845" height="634" alt="Screenshot 2026-04-20 134415" src="https://github.com/user-attachments/assets/42708405-fb43-4235-85fd-b1c9abd39a0b" />
 
 ---
 
@@ -69,6 +74,9 @@ Once connected, open a browser and go to: http://192.168.4.1
 - The file will upload to the device
 - Firmware will install automatically
 - The device will reboot when complete
+
+<img width="855" height="307" alt="Screenshot 2026-04-20 134428" src="https://github.com/user-attachments/assets/98a445b7-242b-4597-abdc-e385d7bc6fb6" />
+
 
 ⚠️ Do NOT disconnect power during this process
 
