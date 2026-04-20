@@ -24,10 +24,9 @@ New to Engage Pro Elite? Start here:
 
 ---
 
-## 🎵 Audio & Behaviour
+## 🎵 Audio
 
 - [[Adjust Volume Settings]]
-- [[Bluetooth Behaviour & Delays]]
 
 ---
 
