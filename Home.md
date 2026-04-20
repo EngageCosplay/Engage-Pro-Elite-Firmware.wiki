@@ -30,6 +30,12 @@ New to Engage Pro Elite? Start here:
 
 ---
 
+## 🔄 Firmware
+
+- [[How to Update Firmware]]
+
+---
+
 ## 🛠 Troubleshooting
 
 If something isn’t working as expected:
@@ -41,12 +47,6 @@ Common topics:
 - Bluetooth not connecting
 - No audio output
 - Firmware update issues
-
----
-
-## 🔄 Firmware
-
-- [[How to Update Firmware]]
 
 ---
 
