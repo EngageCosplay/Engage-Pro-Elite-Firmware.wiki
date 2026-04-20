@@ -54,9 +54,10 @@ The device will:
 ## ⏱ Connection Timing
 
 - Initial connection may take a few seconds
+- If connection fails, power down device and follow connection steps again. (Testing has shown first connection attempt with some speakers can time out)
 - Audio playback will begin once the connection is fully established
 
-⚠️ You may notice a short delay before the first sound plays — this is normal
+⚠️ You may notice a short delay before the boot sound plays — this is normal
 
 ---
 
