@@ -82,17 +82,21 @@ This guide helps diagnose and resolve common issues with your **Engage Pro Elite
 
 ### Fix Steps
 
-1. Connect to:
+## 📶 Connect to the Device
 
+1. On your phone or computer, open WiFi settings
+2. The device will now create its own WiFi network. Something similar to this.
+<img width="300" height="350" alt="IMG_1235" src="https://github.com/user-attachments/assets/8e910dba-a5d4-4e08-9bb0-faa0f0357fa9" />
 
-2. Disable mobile data (on phones)
+3. Enter password: engage1234
 
-3. Open:
+---
 
+## 🌐 Open the Portal
 
-4. Try:
-- Refreshing the page
-- Using a different browser
+Once connected, open a browser and go to: http://192.168.4.1
+
+<img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/fe12f94d-ed65-4938-8fa9-9081d0715c3b" />
 
 👉 See: [[WiFi Portal]]
 
@@ -110,7 +114,7 @@ This guide helps diagnose and resolve common issues with your **Engage Pro Elite
 1. Re-download the `.bin` file  
 2. Reboot device  
 3. Re-enter WiFi Portal Mode  
-4. Retry upload  
+4. Retry upload or revert to previous firmware version
 
 ⚠️ Do not power off during update
 
@@ -129,8 +133,8 @@ This guide helps diagnose and resolve common issues with your **Engage Pro Elite
 
 1. Wait for full boot completion  
 2. Restart the device  
-3. Check SD card is properly inserted  
-4. Re-test  
+3. Check SD card status in Wifi Portal's Diagnostic page. Load page and click on SD Test. Does it complete successfully?
+4. Check Button status via Wifi Portal's Diagnostic page. Press each button and confirm if the status changes in the portal.
 
 ---
 
