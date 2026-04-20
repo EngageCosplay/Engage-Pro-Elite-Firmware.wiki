@@ -10,6 +10,7 @@ Button 1 can be used to invoke Bluetooth pairing mode.
 Button 2 can be used to reboot the device
 1 - Press button 2 and the unit will reboot.
 2 - If a bluetooth speaker has previously been connected to it will auto connect after reboot.
+
 ---
 
 ## 🎛 Palm Button Overview
