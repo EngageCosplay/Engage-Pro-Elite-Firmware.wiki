@@ -25,7 +25,7 @@ This guide helps diagnose and resolve common issues with your **Engage Pro Elite
 
 1. Check volume:
    - Increase volume on your speaker
-   - Adjust volume via [[Adjusting Volume (WiFi Portal)]]
+   - Adjust volume via [[Adjust Volume Settings]]
 
 2. Confirm audio mode:
    - Bluetooth → ensure speaker is connected
