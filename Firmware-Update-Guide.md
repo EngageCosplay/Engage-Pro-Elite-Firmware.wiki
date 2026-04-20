@@ -1,17 +1,16 @@
 # Firmware Update Guide
 
-This guide explains how to safely update the firmware on your **Engage Pro Elite**.
+This guide explains how to update the firmware on your **Engage Pro Elite** using the WiFi Portal.
 
 ---
 
 ## ⚠️ Before You Begin
 
-Please read this first:
+Please read this carefully:
 
-- We highlu recommend doing the upgrade from a computer/rather than phone
-- Ensure your device has a **stable power connection**
-- Do NOT disconnect power during the update
-- Only use official firmware from the Engage repository
+- Ensure the device has a **stable power connection**
+- Do NOT power off during the update
+- Only use official firmware from this Engage repository
 
 👉 [Download Firmware](../../releases)
 
@@ -19,63 +18,59 @@ Please read this first:
 
 ## 📥 Step 1 – Download Firmware
 
-1. Go to the firmware releases page:
-   https://github.com/EngageCosplay/Engage-Pro-Elite-Firmware/releases
-
+1. Go to the firmware releases page
 2. Download the latest `.bin` file
+
+Example: engage_pro_elite_v2.2.4.bin
 
 
 ---
 
 ## 📡 Step 2 – Enter WiFi Portal Mode
 
-1. Power off the device
-2. Hold **Button 8**
-3. Power on while holding Button 8
-4. Release once the device starts
-
-
-The device will create a WiFi network.
+1. Power off the device  
+2. Hold **Button 8**  
+3. Power on while holding Button 8  
+4. Release once the device starts  
 
 ---
 
-## 📶 Step 3 – Connect to the Device
+## 📶 Connect to the Device
 
-1. On your phone or computer, connect to: ENGAGE_PRO_XXXXXXX
-2. Enter password: engage1234
+1. On your phone or computer, open WiFi settings
+2. The device will now create its own WiFi network. Something similar to this.
+<img width="300" height="350" alt="IMG_1235" src="https://github.com/user-attachments/assets/8e910dba-a5d4-4e08-9bb0-faa0f0357fa9" />
 
-
-⚠️ If prompted about no internet connection, stay connected anyway.
+3. Enter password: engage1234
 
 ---
 
-## 🌐 Step 4 – Open the Web Portal
+## 🌐 Open the Portal
 
-Open a browser and go to: http://192.168.4.1
+Once connected, open a browser and go to: http://192.168.4.1
+
+<img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/fe12f94d-ed65-4938-8fa9-9081d0715c3b" />
 
 
-If it does not load:
-- Disable mobile data (on phones)
-- Try refreshing the page
-- Ensure you are connected to the device WiFi
+⚠️ If your device warns about no internet connection, stay connected.
 
 ---
 
 ## ⬆️ Step 5 – Upload Firmware
 
 1. Navigate to **Firmware Update**
-2. Select the `.bin` file you downloaded
+2. Select the `.bin` file
 3. Start the upload
 
 ---
 
-## ⏳ Step 6 – Wait for Completion
+## ⏳ Step 6 – Installation
 
-- The upload will take a short time
-- The device will automatically install the firmware
-- The device will reboot once complete
+- The file will upload to the device
+- Firmware will install automatically
+- The device will reboot when complete
 
-⚠️ Do NOT power off during this process
+⚠️ Do NOT disconnect power during this process
 
 ---
 
@@ -83,22 +78,54 @@ If it does not load:
 
 After reboot:
 
+- Login to Portal to confirm Firmware version
 - Device should start normally
-- Test button inputs and audio
-- Confirm expected behaviour
+- Test button inputs
+- Confirm audio playback works as expected
 
 ---
 
-## ❌ Troubleshooting
+## ❌ Common Issues
 
 ### Portal Not Loading
-- Make sure you are connected to the device WiFi
-- Disable mobile data
-- Try another browser
+- Not connected to device WiFi
+- Mobile data interfering
+- Incorrect IP address
 
 ---
 
 ### Upload Fails
-- Ensure `.bin` file is not corrupted
-- Retry the process
-- Reboot device
+- File corrupted or incomplete
+- Retry upload
+- Reboot device and try again
+
+---
+
+### Device Not Responding After Update
+- Power cycle the device
+- Retry the update process
+
+---
+
+## 🔁 Recovery Tip
+
+If something goes wrong:
+
+- Re-enter WiFi Portal Mode (Button 8 at boot)
+- Downgrade back to previous version.  Option is available on the Firmware Update page on the portal.
+
+---
+
+## ⚠️ Important Notes
+
+- Only install firmware intended for Engage Pro Elite
+- Do not interrupt the update process
+- Always use official firmware releases
+
+---
+
+## 🛠 Need Help?
+
+👉 [[WiFi Portal]]  
+👉 [[Troubleshooting Guide]]  
+👉 [[How to Report an Issue]]
