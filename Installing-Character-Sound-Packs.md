@@ -12,88 +12,76 @@ Each bank represents a different character or profile and is triggered using the
 
 ---
 
-## 💾 Step 1 – Remove the SD Card
+## ▶️ How to Enter WiFi Portal Mode
 
-1. Power off the device  
-2. Remove the MicroSD card  
-
-⚠️ Do not remove the SD card while the device is powered on
-
----
-
-## 💻 Step 2 – Connect to Your Computer
-
-1. Insert the SD card into your computer  
-2. Open the card in File Explorer (Windows) or Finder (Mac)
+1. Power off the device
+2. Hold **Button 8**
+3. While holding Button 8, power on the device
+4. Release the button once the device starts
 
 ---
 
-## 📁 Folder Structure
+## 📶 Connect to the Device
 
-Sound packs are stored in folders like:
-/bank1/
-/bank2/
-/bank3/
+1. On your phone or computer, open WiFi settings
+2. The device will now create its own WiFi network. Something similar to this.
+<img width="300" height="350" alt="IMG_1235" src="https://github.com/user-attachments/assets/8e910dba-a5d4-4e08-9bb0-faa0f0357fa9" />
+
+3. Enter password: engage1234
+
+---
+
+## 🌐 Open the Portal
+
+Once connected, open a browser and go to: http://192.168.4.1
+
+<img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/fe12f94d-ed65-4938-8fa9-9081d0715c3b" />
 
 
-Each folder contains the audio files for that bank.
+---
+
+## ⚠️ Important Notes (Very Important)
+
+- The device WiFi **does NOT provide internet access**
+- Your phone may warn:
+  - “No internet connection”
+  - “Switch network?”
+  
+👉 Stay connected to the device WiFi
+
+---
+
+Navigate to the Upload Character Pack page via links at the bottom
 
 ---
 
 ## ➕ Installing a Sound Pack
 
-### Option 1 – Replace an Existing Bank
 
-1. Open the SD card  
-2. Choose a bank folder (e.g. `bank1`)  
-3. Delete all files inside that folder  
-4. Copy the new sound pack files into the same folder  
+1. Select from the dropdown the bank folder you wish to install to
 
-⚠️ Do not rename the bank folder itself
+<img width="377" height="693" alt="image" src="https://github.com/user-attachments/assets/fbf3bcb6-113b-4d4f-b385-0a41cf9605ee" />
 
----
+3. Select the Character pack zip file you have been sent.
 
-### Option 2 – Add a New Bank
-
-If free banks are available:
-
-1. Create or use an empty folder (e.g. `bank4`)  
-2. Copy the sound pack files into that folder  
+4. Click on Upload
 
 ---
 
 ## ➖ Removing a Sound Pack
 
-1. Open the SD card  
-2. Navigate to the bank folder (e.g. `bank2`)  
-3. Delete the files inside  
+1. Navigate to the Manage Sound Backs page
 
-You can leave the folder empty or replace it with a new pack.
+<img width="375" height="646" alt="image" src="https://github.com/user-attachments/assets/2501a2ad-8d94-45b4-bb8a-984ee9ee1ed8" />
 
----
-
-## 🎵 File Requirements
-
-For best performance:
-
-- Use supported audio formats (e.g. WAV)
-- Ensure files follow correct naming conventions
-- Avoid unsupported or incorrectly named files
-
-⚠️ Incorrect files may result in missing or broken sounds
+2. Click the Clear Bank button next to the bank you with to clear.
 
 ---
 
-## 🔄 Step 3 – Reinsert SD Card
-
-1. Safely eject the SD card from your computer  
-2. Insert it back into the device  
-3. Power on the device  
-
----
 
 ## 🔁 Step 4 – Test
 
+- Boot device normally and wait for 1st Bank Boot announcement
 - Switch banks using:
   - Hold **Button 1 + Button 8**
 - Trigger sounds to confirm everything is working
