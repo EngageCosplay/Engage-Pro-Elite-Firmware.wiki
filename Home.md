@@ -46,7 +46,6 @@ Common topics:
 
 ## 🔄 Firmware
 
-- [[Firmware Versions & Changelog]]
 - [[How to Update Firmware]]
 
 ---
