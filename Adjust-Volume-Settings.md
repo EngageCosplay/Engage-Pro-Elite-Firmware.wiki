@@ -2,7 +2,9 @@
 
 This guide explains how to adjust the volume on your **Engage Pro Elite** using the WiFi Portal.
 You need a device connect to the Aux port to hear the 'test audio' as Bluetooth cannot be active at the same time as Wifi.
-Some wired headphones would suffice. **NOTE - Audio via Aux is always louder than Bluetooth. So take that into consideration.**
+Some wired headphones would suffice. 
+
+**NOTE - Audio via Aux is always louder than Bluetooth. So take that into consideration.**
 ---
 
 ## 🔊 Overview
