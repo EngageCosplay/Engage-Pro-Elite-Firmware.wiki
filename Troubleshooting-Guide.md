@@ -146,7 +146,7 @@ Once connected, open a browser and go to: http://192.168.4.1
 
 ### Fix Steps
 
-1. Adjust volume via [[Adjusting Volume (WiFi Portal)]]
+1. Adjust volume via [[Adjust Volume Settings]]
 2. Adjust speaker volume
 3. Reduce volume if distorted
 
