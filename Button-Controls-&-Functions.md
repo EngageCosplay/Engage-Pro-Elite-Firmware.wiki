@@ -5,7 +5,7 @@ This page explains how the buttons on your **Engage Pro Elite** operate.
 ## 🎛 Main Unit Buttons Overview
 Button 1 can be used to invoke Bluetooth pairing mode.  
 1 - Power on the device and wait around 2-3 seconds.
-2 - Hold button 1 un til the onboard Blue LED starts flashing
+2 - Hold button 1 until the onboard Blue LED starts flashing
 
 Button 2 can be used to reboot the device
 1 - Press button 2 and the unit will reboot.
