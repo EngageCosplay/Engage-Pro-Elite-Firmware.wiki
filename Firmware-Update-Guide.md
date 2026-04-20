@@ -141,6 +141,6 @@ If something goes wrong:
 
 ## 🛠 Need Help?
 
-👉 [[WiFi Portal]]  
+👉 [[WiFi Portal Mode]]
 👉 [[Troubleshooting Guide]]  
 👉 [[How to Report an Issue]]
