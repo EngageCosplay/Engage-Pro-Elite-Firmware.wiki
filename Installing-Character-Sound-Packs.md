@@ -64,17 +64,26 @@ Navigate to the Upload Character Pack page via links at the bottom
 
 3. Select the Character pack zip file you have been sent.
 
+<img width="908" height="622" alt="Screenshot 2026-04-20 135555" src="https://github.com/user-attachments/assets/62766ad1-4d35-49a6-b40e-80602cf69cc4" />
+
 4. Click on Upload
+5. Screen will confirm pack is installed.  You should now see it on the Main page.
+
+<img width="905" height="284" alt="Screenshot 2026-04-20 135635" src="https://github.com/user-attachments/assets/12d7880b-db56-49f7-b5ca-c3d59183165f" />
+<img width="818" height="772" alt="image" src="https://github.com/user-attachments/assets/211d4679-b603-469d-a600-46867bde3cd9" />
 
 ---
 
 ## ➖ Removing a Sound Pack
-
+This will delete the files from your SD card!
 1. Navigate to the Manage Sound Backs page
 
 <img width="375" height="646" alt="image" src="https://github.com/user-attachments/assets/2501a2ad-8d94-45b4-bb8a-984ee9ee1ed8" />
 
 2. Click the Clear Bank button next to the bank you with to clear.
+3  A confirmtation page will show and the bank will now be empty.
+
+<img width="885" height="226" alt="Screenshot 2026-04-20 135711" src="https://github.com/user-attachments/assets/e31b5c8e-9dc1-471d-9f29-a2c69cb1292d" />
 
 ---
 
