@@ -118,7 +118,7 @@ Once connected, open a browser and go to: http://192.168.4.1
 
 ⚠️ Do not power off during update
 
-👉 See: [[Firmware Update]]
+👉 See: [[Firmware Update Guide]]  
 
 ---
 
