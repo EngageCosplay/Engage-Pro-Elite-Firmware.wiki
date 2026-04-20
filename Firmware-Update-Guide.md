@@ -87,9 +87,14 @@ Once connected, open a browser and go to: http://192.168.4.1
 After reboot:
 
 - Login to Portal to confirm Firmware version
+
+<img width="608" height="276" alt="image" src="https://github.com/user-attachments/assets/e1bba0bd-3a0e-4bab-aeed-f5c09776d291" />
+
 - Device should start normally
 - Test button inputs
 - Confirm audio playback works as expected
+
+
 
 ---
 
@@ -121,6 +126,8 @@ If something goes wrong:
 
 - Re-enter WiFi Portal Mode (Button 8 at boot)
 - Downgrade back to previous version.  Option is available on the Firmware Update page on the portal.
+
+<img width="894" height="386" alt="Screenshot 2026-04-20 134527" src="https://github.com/user-attachments/assets/c022cf66-8cb3-499f-a95c-f8ecc00589e4" />
 
 ---
 
