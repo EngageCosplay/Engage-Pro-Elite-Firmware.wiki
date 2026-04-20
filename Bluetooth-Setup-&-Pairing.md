@@ -19,13 +19,13 @@ When powered on:
 
 ## 🔗 Pairing a New Bluetooth Speaker
 
-To enter pairing mode:
+You can enter pairing mode one of two ways:
 
 1. Put your speaker into pairing mode
 2. Power on the device
-3. Hold **Button 1 + Button 2**
-4. While holding, press **Button 5**
-5. Release all buttons
+3a. Either press and hold Button 1 on the main unit or
+3b. Hold **Button 1 + Button 2**, While holding, press **Button 5** on the palm unit
+4. Release all buttons
 
 
 The device will:
