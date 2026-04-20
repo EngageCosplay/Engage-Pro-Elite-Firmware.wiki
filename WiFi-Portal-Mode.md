@@ -38,6 +38,7 @@ It runs directly on the device and is accessed over WiFi.
 ## 🌐 Open the Portal
 
 Once connected, open a browser and go to: http://192.168.4.1
+
 <img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/fe12f94d-ed65-4938-8fa9-9081d0715c3b" />
 
 
