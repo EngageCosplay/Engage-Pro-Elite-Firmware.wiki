@@ -33,26 +33,24 @@ Example: engage_pro_elite_v2.2.4.bin
 
 ---
 
-## 📶 Step 3 – Connect to the Device
+## 📶 Connect to the Device
 
-1. Connect to the WiFi network:
+1. On your phone or computer, open WiFi settings
+2. The device will now create its own WiFi network. Something similar to this.
+<img width="300" height="350" alt="IMG_1235" src="https://github.com/user-attachments/assets/8e910dba-a5d4-4e08-9bb0-faa0f0357fa9" />
 
-
-2. Enter password:
-
-
-⚠️ If your device warns about no internet connection, stay connected.
+3. Enter password: engage1234
 
 ---
 
-## 🌐 Step 4 – Open the Portal
+## 🌐 Open the Portal
 
-Open a browser and go to:
+Once connected, open a browser and go to: http://192.168.4.1
 
-If the page does not load:
-- Disable mobile data (on phones)
-- Refresh the page
-- Ensure you are connected to the device WiFi
+<img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/fe12f94d-ed65-4938-8fa9-9081d0715c3b" />
+
+
+⚠️ If your device warns about no internet connection, stay connected.
 
 ---
 
@@ -78,6 +76,7 @@ If the page does not load:
 
 After reboot:
 
+- Login to Portal to confirm Firmware version
 - Device should start normally
 - Test button inputs
 - Confirm audio playback works as expected
