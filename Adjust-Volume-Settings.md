@@ -27,24 +27,30 @@ The setting is saved and will persist after power off.
 
 ## 📶 Step 2 – Connect to the Device
 
-1. Connect to the WiFi network:
+1. The device will now create its own WiFi network. Something similar to this.
 
-2. Enter password:
+<img width="300" height="350" alt="IMG_1235" src="https://github.com/user-attachments/assets/df8c8877-d8b3-4f3c-b408-d303b9067bdd" />
 
+
+2. Enter password: engage1234
 
 ---
 
 ## 🌐 Step 3 – Open the Portal
 
-Open a browser and go to:
+Open a browser and go to: http://192.168.4.1
 
+<img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/a6aa4712-dfff-4c33-997f-d04c3de3064f" />
 
 ---
 
 ## 🎚 Step 4 – Adjust Volume
 
-1. Navigate to the **Volume** page  
+1. Navigate to the **Audio** page via link at the bottom.
 2. Use the slider to set your desired level  
+
+<img width="396" height="717" alt="image" src="https://github.com/user-attachments/assets/d6bd7ad9-6078-480a-b20f-22c56680fd22" />
+
 
 Volume range:
 - **1 = Lowest**
@@ -55,14 +61,14 @@ Volume range:
 ## 🔊 Step 5 – Test Volume
 
 - Adjust the slider
-- Trigger a sound using the device buttons
+- Use the button to play a Test Sound
 - Fine-tune as needed
 
 ---
 
 ## 💾 Step 6 – Save Settings
 
-- Volume is automatically saved
+- Click on Save
 - The selected level will persist after reboot
 
 ---
