@@ -32,7 +32,7 @@ New to Engage Pro Elite? Start here:
 
 ## 🔄 Firmware
 
-- [[How to Update Firmware]]
+- [[Firmware Update Guide]]  
 
 ---
 
