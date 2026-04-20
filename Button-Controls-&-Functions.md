@@ -2,13 +2,22 @@
 
 This page explains how the buttons on your **Engage Pro Elite** operate.
 
+## 🎛 Main Unit Buttons Overview
+Button 1 can be used to invoke Bluetooth pairing mode.  
+1 - Power on the device and wait around 2-3 seconds.
+2 - Hold button 1 un til the onboard Blue LED starts flashing
+
+Button 2 can be used to reboot the device
+1 - Press button 2 and the unit will reboot.
+2 - If a bluetooth speaker has previously been connected to it will auto connect after reboot.
 ---
 
-## 🎛 Overview
+## 🎛 Palm Button Overview
 
-The Engage Pro Elite features **8 main buttons**, each used to trigger sounds and system functions.
+The Engage Pro Elite features **8 main buttons**, on the palm each used to trigger sounds and system functions.
+There are then 2 additional buttons on the main unit (labelled 1 & 2).
 
-Buttons support different types of input:
+Palm Buttons support different types of input:
 
 - **Short Press**
 - **Medium Hold**
