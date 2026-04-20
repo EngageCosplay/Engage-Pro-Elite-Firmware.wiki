@@ -56,9 +56,12 @@ Before submitting an issue:
 Collecting Logs - When the issue you are reporting occurs follow these steps to collect the Event Logs.
 For Event Logs you need to access the Wifi Portal.  With the unit powered off hold button 8 and power on the unit.
 On your phone or laptop look for the Engage Elite WIfi SSID.  It will look similar to the image below.
-<img width="600" height="650" alt="IMG_1235" src="https://github.com/user-attachments/assets/4b57ed29-c926-4516-abb2-1772ad5fb1a3" />
+
+<img width="300" height="350" alt="IMG_1235" src="https://github.com/user-attachments/assets/4b57ed29-c926-4516-abb2-1772ad5fb1a3" />
 
 Once connected browse to http://192.168.4.1 and the portal will load to the main page.
+
+<img width="390" height="822" alt="image" src="https://github.com/user-attachments/assets/0871f3e8-b5fc-4320-b6d5-6fee95209f2f" />
 
 Scroll down and select Event Log, on the next screen click on the button to download the logs.  You can now upload this log file to your issue ticket.
 ---
