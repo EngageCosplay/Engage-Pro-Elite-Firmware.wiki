@@ -21,6 +21,7 @@ New to Engage Pro Elite? Start here:
 - [[Bluetooth Setup & Pairing]]
 - [[Wired Mode (3.5mm Audio)]]
 - [[Button Controls & Functions]]
+- [[Installing Character Sound Packs]]
 
 ---
 
