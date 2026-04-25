@@ -23,8 +23,8 @@ You can enter pairing mode one of two ways:
 
 1. Put your speaker into pairing mode
 2. Power on the device
-3a. Either press and hold Button 1 on the main unit or
-3b. Hold **Button 1 + Button 2**, While holding, press **Button 5** on the palm unit
+3. A - Either press and hold Button 1 on the main unit or
+3. B - Hold **Button 1 + Button 2**, While holding, press **Button 5** on the palm unit
 4. Release all buttons
 
 
@@ -33,6 +33,7 @@ The device will:
 - Enter pairing mode
 - Begin scanning for nearby speakers
 - Onboard Blue LED will begin flashing (this can be observed through the pin hole ontop of the case) to show device is in pairing mode.
+- If no Bluetooth device is connected after 20 seconds the pairing mode will automatically turn off and the Blue LED will stop flashing.
 
 ---
 
