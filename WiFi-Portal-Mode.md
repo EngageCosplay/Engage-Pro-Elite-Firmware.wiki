@@ -27,7 +27,7 @@ Second-
 1. Power off the device
 2. Hold **Button 8**
 3. While holding Button 8, power on the device
-4. Release the button once the device starts
+4. Release the button after 2-3 seconds
 
 ---
 
