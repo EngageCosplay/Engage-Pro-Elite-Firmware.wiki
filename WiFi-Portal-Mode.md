@@ -17,7 +17,13 @@ It runs directly on the device and is accessed over WiFi.
 ---
 
 ## ▶️ How to Enter WiFi Portal Mode
+You can activate the Wifi portal two ways.
+First-
+1. If unit is already powered on
+2. Hold **Button 8**
+3. On the main unit press and release **Button 2**
 
+Second-
 1. Power off the device
 2. Hold **Button 8**
 3. While holding Button 8, power on the device
