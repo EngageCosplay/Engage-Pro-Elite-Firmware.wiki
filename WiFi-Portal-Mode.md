@@ -14,7 +14,8 @@ The WiFi Portal is a built-in web interface that lets you:
 
 It runs directly on the device and is accessed over WiFi.
 
-A video walkthrough can be seen here -> [Activating Wifi Portal](https://youtu.be/-Mq0x98EO4U)
+
+A video walkthrough can be seen here -> [Activating Wifi Portal](https://youtu.be/sRn8c7swhz4)
 ---
 
 ## ▶️ How to Enter WiFi Portal Mode
