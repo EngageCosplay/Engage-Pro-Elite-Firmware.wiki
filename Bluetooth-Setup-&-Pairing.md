@@ -15,6 +15,7 @@ When powered on:
 
 ⚠️ On first use, you will need to pair a speaker.
 
+A video demonstration can be seen here -> [Connecting to Speakers](https://youtu.be/cx-pu2B_KqY)
 ---
 
 ## 🔗 Pairing a New Bluetooth Speaker
