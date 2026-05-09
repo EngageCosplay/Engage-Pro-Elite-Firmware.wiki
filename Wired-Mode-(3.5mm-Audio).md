@@ -15,18 +15,9 @@ In this mode:
 
 ---
 
+A video demo for this can be seen here -> [Connecting via Aux cable](https://www.youtube.com/watch?v=cx-pu2B_KqY&t=101s)
+
 ## ▶️ How to Enter Wired Mode
-
-1. Power off the device
-2. Hold **Button 4**
-3. While holding Button 4, power on the device
-4. Release the button once the device starts
-
-The device will now boot in **wired mode**.
-
----
-
-## 🔊 Connecting Audio
 
 1. Plug a **3.5mm audio cable** into the device
 2. Connect the other end to:
@@ -35,6 +26,9 @@ The device will now boot in **wired mode**.
    - or headphones (for testing)
 
 3. Ensure the external device is powered on and volume is set appropriately
+4. Hold **Button 4** on the hand unit
+4. If Pro Elite is powered on press **Button 2** on the main board to reboot it or just power on
+5. Boot sound will play and *Button 4** can be released
 
 ---
 
