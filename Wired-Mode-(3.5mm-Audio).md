@@ -15,7 +15,7 @@ In this mode:
 
 ---
 
-A video demo for this can be seen here -> [Connecting via Aux cable](https://www.youtube.com/watch?v=cx-pu2B_KqY&t=101s)
+A video demo for this can be seen here -> [Connecting via Aux cable](https://www.youtube.com/watch?v=cx-pu2B_KqY&t=102s)
 
 ## ▶️ How to Enter Wired Mode
 
