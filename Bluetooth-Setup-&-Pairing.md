@@ -26,6 +26,7 @@ You can enter pairing mode one of two ways:
 3. A - Either press and hold Button 1 on the main unit or
 3. B - Hold **Button 1 + Button 2**, While holding, press **Button 5** on the palm unit
 4. Release all buttons
+5. The Blue led will blink to confirm unit is in pairing mode.
 
 
 The device will:
