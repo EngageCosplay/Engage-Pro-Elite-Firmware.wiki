@@ -2,6 +2,7 @@
 
 This guide explains how to update the firmware on your **Engage Pro Elite** using the WiFi Portal.
 
+A demonstration of upgrading firmware can be seen here -> [Firmware Upgrade](https://youtu.be/eQHuoc8gr5o?t=157)
 ---
 
 ## ⚠️ Before You Begin
