@@ -11,7 +11,7 @@ This guide covers setup, firmware updates, usage, and troubleshooting.
 New to Engage Pro Elite? Start here:
 
 👉 [[Initial Setup Guide]]  
-👉 [[Firmware Update Guide]]  
+👉 [[General Use]] 
 
 ---
 
