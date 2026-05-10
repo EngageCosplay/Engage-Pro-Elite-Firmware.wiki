@@ -33,7 +33,7 @@ New to Engage Pro Elite? Start here:
 
 ## General Use
 
-- - [[General Use]]  
+- [[General Use]]  
 
 ---
 
