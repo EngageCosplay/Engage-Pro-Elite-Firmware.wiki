@@ -20,20 +20,7 @@ Depending on the sound pack template, each interaction may trigger different aud
 
 # ▶️ Click Actions
 
-A normal button press ("click") will typically trigger a standard sound.
-
-Examples:
-- Voice lines
-- Effects
-- Character responses
-- Conversation prompts
-
-Some templates may assign an entire category of sounds to a button click.
-
-Repeated presses may:
-- cycle through multiple sounds
-- randomise playback
-- continue a conversation flow
+A normal button press ("click") will trigger audio on the assigned button. Each press triggers the next audio. (Current audio needs to finish before next line can be played).
 
 ---
 
@@ -42,8 +29,8 @@ Repeated presses may:
 Holding a button briefly may trigger a different category of sounds from the same button.
 
 Example:
-- Click = standard conversation lines
-- Short Hold = aggressive or alternate responses
+- Click = Yes responses
+- Short Hold = Greeting responses
 
 This allows a single button to support multiple sound categories.
 
@@ -80,8 +67,7 @@ This creates a layered, cinematic audio experience.
 
 ## ⏹ Stopping Polyphonic Audio
 
-- Press the same button again (template dependent)
-- Or perform the assigned stop action
+- Press and hold the same button again (template dependent)
 
 ⚠️ Polyphonic behaviour depends on the sound pack template.
 
@@ -115,7 +101,7 @@ While in Q & A Mode:
 ---
 
 ## Buttons 2 – 4
-- Play optional responses
+- Play optional responses (check template)
 - Automatically exit Q & A Mode after playback
 
 ---
