@@ -2,6 +2,8 @@
 
 This guide explains how to install and remove sound packs on your **Engage Pro Elite** using the MicroSD card.
 
+A video of installing or managing character packs can be seen here -> [Character Packs](https://youtu.be/eQHuoc8gr5o?t=76)
+
 ---
 
 ## 📦 What is a Sound Pack?
