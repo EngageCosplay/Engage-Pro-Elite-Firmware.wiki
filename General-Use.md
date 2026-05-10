@@ -119,6 +119,44 @@ While in Q & A Mode:
 
 ---
 
+# 👤 Character Profiles
+
+The Engage Pro Elite can store up to **6 character profiles**.
+
+Each profile contains its own:
+
+- Sound pack
+
+- Button layout
+
+- Character interactions
+
+- Q & A behaviour
+
+---
+
+## ▶️ Default Profile Behaviour
+
+When powered on, the device will always load the **first installed profile** by default.
+
+The boot sound for that profile will automatically play during startup.
+
+---
+
+## 🔄 Switching Profiles
+
+To switch to the next installed character profile:
+
+1. Hold **Button 1**
+
+2. Press **Button 8**
+
+The next profile will load and its boot sound will play.
+
+Repeat the process to cycle through available profiles
+
+---
+
 
 # 🛠 Still Having Issues?
 
