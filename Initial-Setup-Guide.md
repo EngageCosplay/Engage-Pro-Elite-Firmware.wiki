@@ -32,10 +32,9 @@ To force wired mode:
 
 1. Hold **Button 4**
 2. While holding, power on the device
-3. Release after boot begins
+3. Release after boot sound plays 
 
 - Bluetooth will be disabled
 - Audio will output via the 3.5mm jack
-
+- Wired mode has to always be manually triggered 
 ---
-A boot sound will play and the device will now be working.  
