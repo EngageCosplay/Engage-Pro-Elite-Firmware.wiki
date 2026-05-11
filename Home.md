@@ -22,6 +22,8 @@ New to Engage Pro Elite? Start here:
 - [[Wired Mode (3.5mm Audio)]]
 - [[Button Controls & Functions]]
 - [[Installing Character Sound Packs]]
+- [[Migrating pre-purchased Pro Character Sound Packs]]
+- [[Adding your own Sound Pack]]
 
 ---
 
