@@ -126,6 +126,8 @@ The Mandalorian.zip
 4. Select the ZIP file you created
 5. Follow the on-screen upload process
 
+👉 See: [[Installing-Character-Sound-Packs]]
+
 ---
 
 # 👤 Character Profiles on Engage Pro Elite
