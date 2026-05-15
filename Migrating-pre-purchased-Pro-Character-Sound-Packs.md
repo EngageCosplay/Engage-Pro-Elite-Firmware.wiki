@@ -12,7 +12,6 @@ You will need:
 - A computer with SD card access
 - An SD card adapter or reader
 - Your Engage Pro Elite device
-- The **Engage Pro Elite Character Pack Tool**
 
 ---
 
@@ -45,9 +44,51 @@ Inside you will see the audio files for that character template.
 
 ---
 
-# 🛠 Step 3 – Open the Character Pack Tool
+# ⬇️ Step 3 – Download the Character Pack Tool
 
-Launch the:
+1. Download the latest:
+
+```text
+Engage Pro Elite Character Pack Tool.zip
+```
+
+from the Engage Pro Elite GitHub page.
+
+2. Save the ZIP file to your computer.
+
+Recommended locations:
+
+```text
+Downloads
+Desktop
+Documents
+```
+
+---
+
+# 📦 Step 4 – Extract the Tool ZIP
+
+1. Right click the downloaded ZIP file
+2. Select:
+
+```text
+Extract All
+```
+
+3. Choose where to extract the files
+4. Click:
+
+```text
+Extract
+```
+
+Windows will create a new folder containing the Character Pack Tool.
+
+---
+
+# 🚀 Step 5 – Launch the Character Pack Tool
+
+Open the extracted folder and launch:
 
 ```text
 Engage Pro Elite Character Pack Tool
@@ -57,15 +98,17 @@ The tool automatically creates a firmware-compatible ZIP file for use with the E
 
 ---
 
-# 📂 Step 4 – Select the Source Folder
+# 📂 Step 6 – Select the Source Folder
 
 In the tool:
 
 1. Click:
-   ```text
-   Browse
-   ```
-   next to **Source Folder**
+
+```text
+Browse
+```
+
+next to **Source Folder**
 
 2. Select the original character bank folder from your SD card
 
@@ -77,13 +120,15 @@ SD Card\bank3
 
 ---
 
-# 💾 Step 5 – Select the ZIP Destination
+# 💾 Step 7 – Select the ZIP Destination
 
 1. Click:
-   ```text
-   Browse
-   ```
-   next to **Destination**
+
+```text
+Browse
+```
+
+next to **Destination**
 
 2. Select where you want the generated ZIP file saved
 
@@ -99,7 +144,7 @@ Documents
 
 ---
 
-# 👤 Step 6 – Enter the Character Name
+# 👤 Step 8 – Enter the Character Name
 
 In the **Character Name** field, enter the name you want displayed inside the Engage Pro Elite portal.
 
@@ -121,7 +166,7 @@ file for you.
 
 ---
 
-# 📦 Step 7 – Create the Character Pack ZIP
+# 📦 Step 9 – Create the Character Pack ZIP
 
 1. Click:
 
@@ -140,7 +185,7 @@ Once complete, the ZIP file will be ready for upload.
 
 ---
 
-# 📡 Step 8 – Upload to Engage Pro Elite
+# 📡 Step 10 – Upload to Engage Pro Elite
 
 1. Power on your Engage Pro Elite in WiFi Portal Mode
 2. Open the WiFi Portal
