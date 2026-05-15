@@ -50,7 +50,7 @@ Inside you will see the audio files for that character template.
 
 [Engage Pro Elite Character Pack Tool.zip](https://github.com/EngageCosplay/Engage-Pro-Elite-Firmware/blob/main/Engage_Pro_Elite_Character_Pack_Tool_v4.zip)
 
-from the Engage Pro Elite GitHub page.
+Click the icon on the right side to 'Download raw file'.
 
 2. Save the ZIP file to your computer.
 
