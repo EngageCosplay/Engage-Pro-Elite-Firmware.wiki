@@ -1,6 +1,6 @@
 # Migrating Engage Pro Character Templates to Engage Pro Elite
 
-This guide explains how to migrate existing character templates from the original **Engage Pro** system to the **Engage Pro Elite** using the **Engage Pro Elite Character Pack Tool**.
+This guide explains how to migrate existing character templates from the original **Engage Pro** system to the **Engage Pro Elite** using the **Engage Pro Elite Character Pack Tool**. Please ensure your device is running Firmware **2.2.7** or later before uploading character packs.
 
 ---
 
