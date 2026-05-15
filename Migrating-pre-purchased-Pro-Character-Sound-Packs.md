@@ -1,6 +1,6 @@
 # Migrating Engage Pro Character Templates to Engage Pro Elite
 
-This guide explains how to migrate existing character templates from the original **Engage Pro** system to the **Engage Pro Elite**.
+This guide explains how to migrate existing character templates from the original **Engage Pro** system to the **Engage Pro Elite** using the **Engage Pro Elite Character Pack Tool**.
 
 ---
 
@@ -12,6 +12,7 @@ You will need:
 - A computer with SD card access
 - An SD card adapter or reader
 - Your Engage Pro Elite device
+- The **Engage Pro Elite Character Pack Tool**
 
 ---
 
@@ -44,35 +45,63 @@ Inside you will see the audio files for that character template.
 
 ---
 
-# 📝 Step 3 – Create the Character Name File
+# 🛠 Step 3 – Open the Character Pack Tool
 
-Inside the selected bank folder:
-
-1. Right click in the folder
-2. Select:
-   - **New**
-   - **Text Document**
-
-Create a new text file named:
+Launch the:
 
 ```text
-character
+Engage Pro Elite Character Pack Tool
 ```
 
-⚠️ Ensure the file is named exactly:
-- `character`
-
-Do NOT include:
-- `.txt`
-- spaces
-- additional characters
+The tool automatically creates a firmware-compatible ZIP file for use with the Engage Pro Elite WiFi Portal.
 
 ---
 
-# ✏️ Step 4 – Add the Character Name
+# 📂 Step 4 – Select the Source Folder
 
-1. Open the `character` file
-2. Enter the name of the character/template
+In the tool:
+
+1. Click:
+   ```text
+   Browse
+   ```
+   next to **Source Folder**
+
+2. Select the original character bank folder from your SD card
+
+Example:
+
+```text
+SD Card\bank3
+```
+
+---
+
+# 💾 Step 5 – Select the ZIP Destination
+
+1. Click:
+   ```text
+   Browse
+   ```
+   next to **Destination**
+
+2. Select where you want the generated ZIP file saved
+
+Recommended locations:
+
+```text
+Desktop
+Downloads
+Documents
+```
+
+⚠️ Do NOT select the original character folder itself as the destination.
+
+---
+
+# 👤 Step 6 – Enter the Character Name
+
+In the **Character Name** field, enter the name you want displayed inside the Engage Pro Elite portal.
 
 Examples:
 
@@ -82,40 +111,36 @@ The Mandalorian
 Darth Vader
 ```
 
-3. Save and close the file
-
----
-
-# 📦 Step 5 – Create the ZIP File
-
-1. Select all files inside the bank folder:
-   - Press:
-     ```text
-     Ctrl + A
-     ```
-
-2. Right click one of the selected files
-3. Choose:
-   - **Send to**
-   - **Compressed (zipped) folder**
-
----
-
-# 🏷 Step 6 – Name the ZIP File
-
-Name the ZIP file after the character.
-
-Examples:
+The tool automatically creates or updates the required:
 
 ```text
-Darth Vader.zip
-Boba Fett - ESB.zip
-The Mandalorian.zip
+character.txt
 ```
+
+file for you.
 
 ---
 
-# 📡 Step 7 – Upload to Engage Pro Elite
+# 📦 Step 7 – Create the Character Pack ZIP
+
+1. Click:
+
+```text
+Create Pro Elite ZIP
+```
+
+The tool will:
+
+- Validate the folder structure
+- Create/update `character.txt`
+- Build a firmware-compatible ZIP file
+- Display progress during creation
+
+Once complete, the ZIP file will be ready for upload.
+
+---
+
+# 📡 Step 8 – Upload to Engage Pro Elite
 
 1. Power on your Engage Pro Elite in WiFi Portal Mode
 2. Open the WiFi Portal
@@ -123,7 +148,7 @@ The Mandalorian.zip
 👉 See: [[WiFi Portal]]
 
 3. Navigate to the character/profile upload section
-4. Select the ZIP file you created
+4. Select the generated ZIP file
 5. Follow the on-screen upload process
 
 👉 See: [[Installing-Character-Sound-Packs]]
@@ -135,7 +160,8 @@ The Mandalorian.zip
 The Engage Pro Elite supports up to **6 character profiles**.
 
 Once uploaded:
-- The character will be added to the profile list
+
+- The character will appear in the portal profile list
 - Profiles can be switched directly from the device
 
 👉 See: [[General Use]]
@@ -144,31 +170,36 @@ Once uploaded:
 
 # ⚠️ Important Notes
 
-- Only ZIP the contents of the character folder, not the folder itself
-- Ensure the `character` file exists before creating the ZIP
-- Incorrect ZIP structure may prevent the profile from importing correctly
+- The Character Pack Tool creates the correct ZIP structure automatically
+- The generated ZIP is specifically formatted for Engage Pro Elite firmware compatibility
+- Hidden/system files are ignored automatically
+- Existing `.zip` files inside the source folder are ignored automatically
 
 ---
 
 # ❌ Common Issues
 
 ## Character Not Appearing
-- `character` file missing
-- ZIP structure incorrect
-- Unsupported or missing files
+
+- `character.txt` missing or invalid
+- Incorrect source folder selected
+- Uploading to a non-empty bank
 
 ---
 
 ## Upload Fails
+
 - ZIP file corrupted
 - WiFi connection interrupted
-- Invalid folder structure
+- Uploading to a bank that already contains files
 
 ---
 
 ## Sounds Missing or Incorrect
-- Files copied incorrectly
+
 - Original sound pack incomplete
+- Incorrect files copied to original SD card
+- Unsupported or missing audio files
 
 ---
 
