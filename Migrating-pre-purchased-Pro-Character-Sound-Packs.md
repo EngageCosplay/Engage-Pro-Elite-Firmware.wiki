@@ -48,9 +48,7 @@ Inside you will see the audio files for that character template.
 
 1. Download the latest:
 
-```text
-Engage Pro Elite Character Pack Tool.zip
-```
+[Engage Pro Elite Character Pack Tool.zip](https://github.com/EngageCosplay/Engage-Pro-Elite-Firmware/blob/main/Engage_Pro_Elite_Character_Pack_Tool_v4.zip)
 
 from the Engage Pro Elite GitHub page.
 
