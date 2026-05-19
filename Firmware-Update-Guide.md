@@ -13,7 +13,7 @@ Please read this carefully:
 - Do NOT power off during the update
 - Only use official firmware from this Engage repository
 
-👉 [Download Firmware](../../releases)
+👉 [Download Firmware](https://github.com/EngageCosplay/Engage-Pro-Elite-Firmware/blob/main/Engage_PRO_ELITE_2_2_7.ino.bin)
 
 ---
 
