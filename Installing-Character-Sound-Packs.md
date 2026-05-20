@@ -69,7 +69,7 @@ Navigate to the Upload Character Pack page via links at the bottom
 <img width="908" height="622" alt="Screenshot 2026-04-20 135555" src="https://github.com/user-attachments/assets/62766ad1-4d35-49a6-b40e-80602cf69cc4" />
 
 4. Click on Upload
-5. Screen will confirm pack is installed.  You should now see it on the Main page.
+5. Screen will confirm pack is installed. THIS CAN TAKE UPTO 5 MINS. You should now see it on the Main page.
 
 <img width="905" height="284" alt="Screenshot 2026-04-20 135635" src="https://github.com/user-attachments/assets/12d7880b-db56-49f7-b5ca-c3d59183165f" />
 <img width="818" height="772" alt="image" src="https://github.com/user-attachments/assets/211d4679-b603-469d-a600-46867bde3cd9" />
