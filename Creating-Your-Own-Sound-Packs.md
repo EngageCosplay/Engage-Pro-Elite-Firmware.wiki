@@ -2,8 +2,7 @@
 
 This guide explains how to prepare your own audio files for use with the **Engage Pro Elite**.
 
-⚠️ This guide covers the standard button naming convention for **Click** and **Hold** actions only. Q&A file naming is documented separately.
-
+⚠️ This guide covers the standard button naming convention for **Click** and **Hold** actions only. 
 ---
 
 # 📁 File Naming Convention
