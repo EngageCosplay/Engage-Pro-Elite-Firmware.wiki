@@ -23,7 +23,7 @@ New to Engage Pro Elite? Start here:
 - [[Button Controls & Functions]]
 - [[Installing Character Sound Packs]]
 - [[Migrating pre-purchased Pro Character Sound Packs]]
-- [[Adding your own Sound Pack]]
+- [[Creating Your Own Sound Packs]]
 
 ---
 
